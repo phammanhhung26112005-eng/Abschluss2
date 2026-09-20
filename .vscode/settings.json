@@ -1,0 +1,4 @@
+{
+    "java.checkstyle.configuration": "${workspaceFolder}\\checkstyle-sheet4-5 (3).xml",
+    "java.checkstyle.version": "13.5.0"
+}
